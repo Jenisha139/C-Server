@@ -9,7 +9,7 @@
     - sending back a response
 */
 
-#include <...>   // sockets, I/O, strings, stdio, etc.
+#include <..>   // sockets, I/O, strings, stdio, etc.
 #include "http_parser.h"   // (Person B will provide this header)
 
 int main(int argc, char *argv[]) {
